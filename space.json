@@ -1,0 +1,8 @@
+{
+  "runtime": "typescript",
+  "platformVersion": 31,
+  "entry": "client/dist/index.html",
+  "name": "Video Library",
+  "slug": "video-library",
+  "managedCronJobs": []
+}
