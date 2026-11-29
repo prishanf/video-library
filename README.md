@@ -19,3 +19,7 @@ bun run typecheck
 ```
 
 Saved videos and categories live in the app's database (`app.db`), which is not committed here.
+
+## Deploying
+
+To run this app outside Muse — on Vercel or Cloudflare, with Neon or Supabase Postgres instead of the built-in SQLite file — see [DEPLOYMENT.md](DEPLOYMENT.md). It is a port, not a config change: the database, the action RPC, thumbnail storage, and the client build each need the swap described there.
